@@ -59,13 +59,13 @@ Built with **zero external dependencies** using foundational Python concepts:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/DarkHunter2005/Learn-Depth-Academy/tree/master
+   cd Learn-Depth-Academy
    ```
 
 2. Run the program:
    ```bash
-   python candidate_screening.py
+   python program.py.py
    ```
 
 3. Use the interactive menu to screen, search, configure, or export:
